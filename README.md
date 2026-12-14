@@ -1,89 +1,102 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/banner.svg" width="100%" alt="Nikhil Dhawan Banner" />
-</div>
 
-<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=580&lines=Founder+%40DevSparks+India;Full-Stack+Architect+%26+Software+Engineer;Zero-Fee+FinTech+%26+UPI+Gateway+Innovator;Production+AI+Automation+%26+LLM+Pipelines;Building+Modern+Software+Without+Internal+Teams" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Founder+%40DevSparks+India;Full-Stack+Architect+%26+Software+Engineer;Zero-Fee+FinTech+%26+UPI+Gateway+Innovator;Production+AI+Automation+%26+LLM+Pipelines;Building+Modern+Software+Without+Internal+Teams" alt="Typing SVG" />
   </a>
+
+  <p>
+    <b>Transforming visionary concepts into high-performance, production-ready software systems ⚡</b>
+  </p>
+
+  <p>
+    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Company-DevSparks_India-6D28D9?style=for-the-badge&logo=rocket&logoColor=white" alt="DevSparks India" /></a>
+    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Portfolio-devsparksindia.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/LinkedIn-nkdhawan76-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/GitHub-nkdhawan76-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <img src="https://img.shields.io/badge/Contributions-3%2C044%2B_in_the_last_year-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="3,044 contributions in the last year" />
+    <img src="https://komarev.com/ghpvc/?username=nkdhawan76&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
+  </p>
 </div>
 
-<p align="center">
-  <b>Transforming visionary concepts into high-performance, production-ready software systems ⚡</b>
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Company-DevSparks_India-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white" alt="DevSparks India"></a>
-  <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Portfolio-devsparksindia.com-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/LinkedIn-nkdhawan76-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/GitHub-nkdhawan76-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Contributions-3%2C044%2B_in_the_last_year-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="3,044 contributions in the last year" />
-  <img src="https://komarev.com/ghpvc/?username=nkdhawan76&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
-</p>
+> **Core Mission:** Empowering founders, growing startups, and SMBs to launch production-grade digital products without the overhead of hiring an internal development team.
 
 ---
 
 ### 👨‍💻 Executive Summary & DevSparks India
 
-- 📍 **Based In:** Jaipur, Rajasthan, India 🇮🇳
-- 🚀 **Founder & Lead Architect:** [@DevSparks India](https://devsparksindia.com/) — We engineer end-to-end web applications, resilient backend architectures, FinTech payment solutions, and AI automation systems.
-- 💡 **Core Mission:** Empowering founders, growing startups, and SMBs to launch production-grade digital products without the overhead of hiring an internal development team.
-- 🎯 **Specialties:** Next.js / React full-stack architectures, self-hosted payment gateways, diagnostic automation, and LLM-powered business workflows.
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h4>👋 Profile & Leadership</h4>
+      <ul>
+        <li>📍 <b>Based In:</b> Jaipur, Rajasthan, India 🇮🇳</li>
+        <li>🚀 <b>Founder & Lead Architect:</b> <a href="https://devsparksindia.com/"><b>@DevSparks India</b></a> — engineering end-to-end web apps, resilient backends, FinTech payment systems, and AI automation.</li>
+      </ul>
+    </td>
+    <td width="48%" valign="top">
+      <h4>🎯 Core Specialties</h4>
+      <ul>
+        <li>⚛️ <b>Full-Stack Web:</b> Next.js, React & TypeScript architectures</li>
+        <li>💳 <b>FinTech Systems:</b> Self-hosted zero-fee UPI gateways</li>
+        <li>🤖 <b>AI & Automation:</b> LLM pipelines & prompt engineering</li>
+        <li>🛠️ <b>Diagnostics:</b> Windows automation & CI/CD workflows</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### ⚡ What We Deliver (DevSparks India Services)
+### ⚡ What We Deliver — DevSparks India
 
-| Service Domain | Capabilities & Focus |
-| :--- | :--- |
-| 🌐 **Modern Web Applications** | Next.js, React, TypeScript, responsive UX/UI, high performance & SEO optimization |
-| 💳 **FinTech & Payment Solutions** | Zero-fee UPI payment gateways, dynamic QR generation, SMS/bank notification webhooks |
-| ⚙️ **Backend & Cloud Architecture** | Scalable Node.js & Python APIs, relational/document database modeling, Docker containerization |
-| 🤖 **AI Engineering & Automation** | Production prompt engineering, LLM pipeline integrations, intelligent web tooling |
-| 🛠️ **System Diagnostics & DevOps** | Windows diagnostics automation, infrastructure health monitoring, and CI/CD workflows |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Modern Web Applications</h4>
+      <p>Next.js, React, and TypeScript applications with responsive UX/UI, high performance, and technical SEO optimization.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💳 FinTech & Payment Solutions</h4>
+      <p>Zero-fee UPI payment gateways, dynamic single-use QR generation, and real-time SMS/bank notification webhooks.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend & Cloud Architecture</h4>
+      <p>Scalable Node.js & Python APIs, relational/document database modeling, and Docker containerization.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 AI Engineering & Automation</h4>
+      <p>Production prompt engineering, LLM pipeline integrations, and intelligent automated web tooling.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🛠️ System Diagnostics & DevOps</h4>
+      <p>Windows diagnostics automation, infrastructure health monitoring, uptime dashboards, and CI/CD workflows.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠️ Tech Stack & Arsenal
 
-#### 🎨 Frontend & Design
-<p align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,python,fastapi,mongodb,mysql,postgres,redis,docker,git,githubactions,linux,postman,vercel&perline=10" alt="Tech Stack Icons" />
+</div>
 
-#### ⚙️ Backend, Systems & APIs
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
-</p>
+<br/>
 
-#### 🗄️ Databases & Storage
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-</p>
-
-#### 🚀 DevOps, Tools & Infrastructure
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-</p>
+| Layer | Technologies |
+| :--- | :--- |
+| **🎨 Frontend & Design** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwind-css&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **⚙️ Backend & Systems** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=postman&logoColor=white) |
+| **🗄️ Databases & Cache** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **🚀 DevOps & Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 
 ---
 
@@ -94,42 +107,54 @@
     <td width="50%" valign="top">
       <h3>💳 <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code">Your-Paymant-Gaeway-QR-Code</a></h3>
       <p>Self-hosted, sovereign zero-fee UPI payment gateway with dynamic single-use QR rotation, dual bank SMS/Gmail verification & merchant operations hub.</p>
-      <p><b>Tags:</b> <code>FinTech</code> <code>UPI Integration</code> <code>Node.js</code> <code>Zero-Fee</code></p>
-      <p><a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code"><b>🔗 Explore Payment Gateway →</b></a></p>
+      <p><code>FinTech</code> • <code>UPI Integration</code> • <code>Node.js</code> • <code>Zero-Fee</code></p>
+      <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code">
+        <img src="https://img.shields.io/badge/Explore_Payment_Gateway-%E2%86%92-6D28D9?style=flat-square" alt="Explore Payment Gateway" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/nkdhawan76/WindowsFixKit">WindowsFixKit</a></h3>
-      <p>Comprehensive Windows diagnostics, repair, networking & system troubleshooting toolkit designed for automated system maintenance and troubleshooting.</p>
-      <p><b>Tags:</b> <code>PowerShell</code> <code>Windows Diagnostics</code> <code>System Administration</code></p>
-      <p><a href="https://github.com/nkdhawan76/WindowsFixKit"><b>🔗 Explore WindowsFixKit →</b></a></p>
+      <p>Comprehensive Windows diagnostics, repair, networking & system troubleshooting toolkit designed for automated system maintenance.</p>
+      <p><code>PowerShell</code> • <code>Windows Diagnostics</code> • <code>SysAdmin</code></p>
+      <a href="https://github.com/nkdhawan76/WindowsFixKit">
+        <img src="https://img.shields.io/badge/Explore_WindowsFixKit-%E2%86%92-0EA5E9?style=flat-square" alt="Explore WindowsFixKit" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>💼 <a href="https://github.com/nkdhawan76/devb.io">devb.io</a></h3>
       <p>AI-powered portfolio generator that transforms live GitHub activity into a dynamic, modern developer portfolio without manual maintenance.</p>
-      <p><b>Tags:</b> <code>AI Portfolio</code> <code>TypeScript</code> <code>Developer Tools</code></p>
-      <p><a href="https://github.com/nkdhawan76/devb.io"><b>🔗 Explore devb.io →</b></a></p>
+      <p><code>AI Portfolio</code> • <code>TypeScript</code> • <code>Developer Tools</code></p>
+      <a href="https://github.com/nkdhawan76/devb.io">
+        <img src="https://img.shields.io/badge/Explore_devb.io-%E2%86%92-0EA5E9?style=flat-square" alt="Explore devb.io" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/nkdhawan76/system-prompts-ai-tools">system-prompts-ai-tools</a></h3>
       <p>Curated repository of production-grade system prompts, developer tools, and workflow automation templates for LLM application engineering.</p>
-      <p><b>Tags:</b> <code>Prompt Engineering</code> <code>AI Workflows</code> <code>LLMs</code></p>
-      <p><a href="https://github.com/nkdhawan76/system-prompts-ai-tools"><b>🔗 Explore AI Tools →</b></a></p>
+      <p><code>Prompt Engineering</code> • <code>AI Workflows</code> • <code>LLMs</code></p>
+      <a href="https://github.com/nkdhawan76/system-prompts-ai-tools">
+        <img src="https://img.shields.io/badge/Explore_AI_Tools-%E2%86%92-6D28D9?style=flat-square" alt="Explore AI Tools" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design">PRMP-E-Commerce-3D</a></h3>
       <p>High-conversion 3D landing page experience for modern e-commerce brands featuring interactive models and immersive web graphics.</p>
-      <p><b>Tags:</b> <code>3D Web</code> <code>WebGL</code> <code>UI/UX Design</code></p>
-      <p><a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design"><b>🔗 Explore 3D Design →</b></a></p>
+      <p><code>3D Web</code> • <code>WebGL</code> • <code>UI/UX Design</code></p>
+      <a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design">
+        <img src="https://img.shields.io/badge/Explore_3D_Design-%E2%86%92-6D28D9?style=flat-square" alt="Explore 3D Design" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/nkdhawan76/uptime-kuma">uptime-kuma</a></h3>
       <p>Self-hosted monitoring solution ensuring high availability, latency tracking, and status dashboards across client services and infrastructure.</p>
-      <p><b>Tags:</b> <code>DevOps</code> <code>Service Monitoring</code> <code>Infrastructure</code></p>
-      <p><a href="https://github.com/nkdhawan76/uptime-kuma"><b>🔗 Explore Uptime Kuma →</b></a></p>
+      <p><code>DevOps</code> • <code>Service Monitoring</code> • <code>Infrastructure</code></p>
+      <a href="https://github.com/nkdhawan76/uptime-kuma">
+        <img src="https://img.shields.io/badge/Explore_Uptime_Kuma-%E2%86%92-0EA5E9?style=flat-square" alt="Explore Uptime Kuma" />
+      </a>
     </td>
   </tr>
 </table>
@@ -145,18 +170,18 @@
 <br/>
 
 <div align="center">
-  <table border="0">
+  <table>
     <tr>
       <td valign="top" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&hide_border=false&count_private=true" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&count_private=true&title_color=6D28D9&icon_color=0EA5E9&border_color=E2E8F0" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
       </td>
       <td valign="top" width="50%">
-        <img src="https://streak-stats.demolab.com/?user=nkdhawan76&hide_border=false" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
+        <img src="https://streak-stats.demolab.com/?user=nkdhawan76&ring=6D28D9&fire=0EA5E9&currStreakLabel=6D28D9&border=E2E8F0" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
       </td>
     </tr>
   </table>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide_border=false" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&title_color=6D28D9&border_color=E2E8F0" alt="Top Languages" />
 </div>
 
 ---
@@ -172,15 +197,15 @@ Whether you need a full-stack web application, a customized FinTech payment work
 <br/>
 
 <a href="https://devsparksindia.com/">
-  <img src="https://img.shields.io/badge/🌐_Official_Website-devsparksindia.com-8B5CF6?style=for-the-badge" alt="Official Website"/>
+  <img src="https://img.shields.io/badge/Official_Website-devsparksindia.com-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/nkdhawan76/">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-Connect_With_Nikhil-0A66C2?style=for-the-badge" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Nikhil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/nkdhawan76">
-  <img src="https://img.shields.io/badge/🐙_GitHub-Follow_%40nkdhawan76-181717?style=for-the-badge" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow_%40nkdhawan76-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
@@ -188,4 +213,3 @@ Whether you need a full-stack web application, a customized FinTech payment work
 <i>⚡ "Build a Project Without an Internal Team" — DevSparks India</i>
 
 </div>
-
