@@ -131,8 +131,8 @@
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/github-skyline-3d.svg" width="100%" alt="3D Contribution Skyline" />
 </div>
 
-<details>
-  <summary><b>View Animated 3D Season Contribution Graph</b></summary>
+<details open>
+  <summary><b>Animated 3D Isometric Contribution Graph</b></summary>
   <br/>
   <div align="center">
     <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Season Contribution Graph" />
@@ -141,24 +141,32 @@
 
 <br/>
 
-<div align="center">
-  <table>
-    <tr>
-      <td valign="top" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&count_private=true&bg_color=00000000&title_color=6366F1&text_color=64748B&icon_color=0EA5E9&border_color=334155" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
-      </td>
-      <td valign="top" width="50%">
-        <img src="https://streak-stats.demolab.com/?user=nkdhawan76&background=00000000&ring=6366F1&fire=0EA5E9&currStreakLabel=6366F1&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B&border=334155" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&bg_color=00000000&title_color=6366F1&text_color=64748B&border_color=334155" alt="Top Languages" />
-</div>
+<table>
+  <tr>
+    <td valign="middle" align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=6366F1&text_color=64748B&icon_color=0EA5E9" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
+    </td>
+    <td valign="middle" align="center" width="50%">
+      <img src="https://streak-stats.demolab.com/?user=nkdhawan76&hide_border=true&background=00000000&ring=6366F1&fire=0EA5E9&currStreakLabel=6366F1&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide_border=true&bg_color=00000000&title_color=6366F1&text_color=64748B" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
-  <b>Building a product, payment system, or AI workflow?</b><br/>
-  <sub>Partner directly with <a href="https://devsparksindia.com/">DevSparks India</a> · Connect on <a href="https://www.linkedin.com/in/nkdhawan76/">LinkedIn</a> · Follow <a href="https://github.com/nkdhawan76">@nkdhawan76</a></sub>
+  <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/footer.svg" width="100%" alt="Partner with DevSparks India" />
+
+  <br/><br/>
+
+  <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Partner_With-DevSparks_India-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="DevSparks India" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/Follow-%40nkdhawan76-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 </div>
