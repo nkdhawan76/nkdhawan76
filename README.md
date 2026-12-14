@@ -2,15 +2,15 @@
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/banner.svg" width="100%" alt="Nikhil Dhawan — Principal Full-Stack Architect" />
 
   <a href="https://devsparksindia.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=%3E+Architecting+production+web+platforms+%26+zero-fee+UPI+gateways;%3E+Shipping+LLM+pipelines+%26+automated+systems+for+10%2B+years;%3E+Building+end-to-end+software+without+internal+team+overhead" alt="Architecture Focus" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=6EE7B7&center=true&vCenter=true&width=720&lines=%3E+Architecting+production+web+platforms+%26+zero-fee+UPI+gateways;%3E+Shipping+LLM+pipelines+%26+automated+systems+for+10%2B+years;%3E+Building+end-to-end+software+without+internal+team+overhead" alt="Architecture Focus" />
   </a>
 
   <p>
-    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/DevSparks_India-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="DevSparks India" /></a>
-    <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/LinkedIn-nkdhawan76-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-    <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/GitHub-nkdhawan76-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-    <img src="https://img.shields.io/badge/Contributions-3%2C044%2B_in_the_last_year-0F172A?style=for-the-badge&logo=github&logoColor=10B981" alt="3,044 contributions in the last year" />
-    <img src="https://komarev.com/ghpvc/?username=nkdhawan76&label=VIEWS&color=0F172A&style=for-the-badge" alt="Profile Views" />
+    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/DevSparks_India-064E3B?style=for-the-badge&logo=rocket&logoColor=6EE7B7" alt="DevSparks India" /></a>
+    <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/LinkedIn-nkdhawan76-064E3B?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" alt="LinkedIn" /></a>
+    <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/GitHub-nkdhawan76-064E3B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+    <img src="https://img.shields.io/badge/Contributions-3%2C044%2B_in_the_last_year-064E3B?style=for-the-badge&logo=github&logoColor=10B981" alt="3,044 contributions in the last year" />
+    <img src="https://komarev.com/ghpvc/?username=nkdhawan76&label=VIEWS&color=064E3B&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -66,15 +66,15 @@
       <h4><a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code">Your-Paymant-Gaeway-QR-Code</a></h4>
       <p>Self-hosted, zero-fee UPI payment gateway engineered with dynamic single-use QR rotation, dual bank SMS/Gmail webhook verification, and a merchant reconciliation hub.</p>
       <p><code>FinTech</code> · <code>UPI</code> · <code>Node.js</code> · <code>Webhooks</code></p>
-      <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code"><img src="https://img.shields.io/badge/View_Architecture-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/Your-Paymant-Gaeway-QR-Code?style=flat-square&color=6366F1" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code"><img src="https://img.shields.io/badge/View_Architecture-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/Your-Paymant-Gaeway-QR-Code?style=flat-square&color=059669" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/nkdhawan76/WindowsFixKit">WindowsFixKit</a></h4>
       <p>Automated Windows diagnostics, network stack repair, and system recovery toolkit built for repeatable, scriptable infrastructure troubleshooting.</p>
       <p><code>PowerShell</code> · <code>System Diagnostics</code> · <code>Automation</code></p>
-      <a href="https://github.com/nkdhawan76/WindowsFixKit"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/WindowsFixKit?style=flat-square&color=0EA5E9" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/WindowsFixKit"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/WindowsFixKit?style=flat-square&color=10B981" alt="Stars" />
     </td>
   </tr>
   <tr>
@@ -82,15 +82,15 @@
       <h4><a href="https://github.com/nkdhawan76/devb.io">devb.io</a></h4>
       <p>AI-driven developer portfolio engine that synthesizes live GitHub activity and repository metadata into a structured, zero-maintenance web presence.</p>
       <p><code>TypeScript</code> · <code>Applied AI</code> · <code>Developer Tooling</code></p>
-      <a href="https://github.com/nkdhawan76/devb.io"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/devb.io?style=flat-square&color=0EA5E9" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/devb.io"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/devb.io?style=flat-square&color=10B981" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/nkdhawan76/system-prompts-ai-tools">system-prompts-ai-tools</a></h4>
       <p>Curated engineering reference of production system prompts, agent patterns, and workflow automation templates for reliable LLM application development.</p>
       <p><code>LLM Engineering</code> · <code>Prompt Systems</code> · <code>Automation</code></p>
-      <a href="https://github.com/nkdhawan76/system-prompts-ai-tools"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/system-prompts-ai-tools?style=flat-square&color=6366F1" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/system-prompts-ai-tools"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/system-prompts-ai-tools?style=flat-square&color=059669" alt="Stars" />
     </td>
   </tr>
   <tr>
@@ -98,15 +98,15 @@
       <h4><a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design">PRMP-E-Commerce-3D</a></h4>
       <p>Interactive 3D e-commerce storefront combining WebGL product rendering with conversion-focused frontend performance.</p>
       <p><code>WebGL</code> · <code>3D Frontend</code> · <code>Performance UI</code></p>
-      <a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design?style=flat-square&color=6366F1" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design?style=flat-square&color=059669" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/nkdhawan76/uptime-kuma">uptime-kuma</a></h4>
       <p>Self-hosted observability and synthetic monitoring stack tracking service availability, latency SLAs, and incident alerting across client infrastructure.</p>
       <p><code>Observability</code> · <code>Self-Hosted</code> · <code>Infrastructure</code></p>
-      <a href="https://github.com/nkdhawan76/uptime-kuma"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-0F172A?style=flat-square" alt="View Repository" /></a>
-      <img src="https://img.shields.io/github/stars/nkdhawan76/uptime-kuma?style=flat-square&color=0EA5E9" alt="Stars" />
+      <a href="https://github.com/nkdhawan76/uptime-kuma"><img src="https://img.shields.io/badge/View_Repository-%E2%86%92-064E3B?style=flat-square" alt="View Repository" /></a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/uptime-kuma?style=flat-square&color=10B981" alt="Stars" />
     </td>
   </tr>
 </table>
@@ -117,11 +117,11 @@
 
 | Domain | Core Technologies |
 | :--- | :--- |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![PowerShell](https://img.shields.io/badge/PowerShell-0F172A?style=flat-square&logo=powershell&logoColor=5391FE) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwind-css&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=1572B6) |
-| **Backend &amp; APIs** | ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=FFFFFF) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=postman&logoColor=FF6C37) |
-| **Data &amp; Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-0F172A?style=flat-square&logo=redis&logoColor=DC382D) |
-| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032) ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=FFFFFF) |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-064E3B?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-064E3B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-064E3B?style=flat-square&logo=python&logoColor=3776AB) ![PowerShell](https://img.shields.io/badge/PowerShell-064E3B?style=flat-square&logo=powershell&logoColor=5391FE) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-064E3B?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-064E3B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-064E3B?style=flat-square&logo=tailwind-css&logoColor=6EE7B7) ![HTML5](https://img.shields.io/badge/HTML5-064E3B?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-064E3B?style=flat-square&logo=css3&logoColor=1572B6) |
+| **Backend &amp; APIs** | ![Node.js](https://img.shields.io/badge/Node.js-064E3B?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-064E3B?style=flat-square&logo=express&logoColor=FFFFFF) ![FastAPI](https://img.shields.io/badge/FastAPI-064E3B?style=flat-square&logo=fastapi&logoColor=009688) ![REST APIs](https://img.shields.io/badge/REST_APIs-064E3B?style=flat-square&logo=postman&logoColor=FF6C37) |
+| **Data &amp; Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-064E3B?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-064E3B?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-064E3B?style=flat-square&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-064E3B?style=flat-square&logo=redis&logoColor=DC382D) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-064E3B?style=flat-square&logo=docker&logoColor=2496ED) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-064E3B?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-064E3B?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-064E3B?style=flat-square&logo=git&logoColor=F05032) ![Vercel](https://img.shields.io/badge/Vercel-064E3B?style=flat-square&logo=vercel&logoColor=FFFFFF) |
 
 ---
 
@@ -146,15 +146,15 @@
 <table>
   <tr>
     <td valign="middle" align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=6366F1&text_color=64748B&icon_color=0EA5E9" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=nkdhawan76&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=059669&text_color=64748B&icon_color=10B981" width="100%" alt="Nikhil Dhawan's GitHub Stats" />
     </td>
     <td valign="middle" align="center" width="50%">
-      <img src="https://streak-stats.demolab.com/?user=nkdhawan76&hide_border=true&background=00000000&ring=6366F1&fire=0EA5E9&currStreakLabel=6366F1&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
+      <img src="https://streak-stats.demolab.com/?user=nkdhawan76&hide_border=true&background=00000000&ring=059669&fire=10B981&currStreakLabel=059669&sideLabels=64748B&currStreakNum=64748B&sideNums=64748B&dates=64748B" width="100%" alt="Nikhil Dhawan's GitHub Streak" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide_border=true&bg_color=00000000&title_color=6366F1&text_color=64748B" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide_border=true&bg_color=00000000&title_color=059669&text_color=64748B" alt="Top Languages" />
     </td>
   </tr>
 </table>
@@ -166,9 +166,9 @@
 
   <br/><br/>
 
-  <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Partner_With-DevSparks_India-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="DevSparks India" /></a>
+  <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Partner_With-DevSparks_India-064E3B?style=for-the-badge&logo=rocket&logoColor=6EE7B7" alt="DevSparks India" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/Connect-LinkedIn-064E3B?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/Follow-%40nkdhawan76-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/Follow-%40nkdhawan76-064E3B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
 </div>

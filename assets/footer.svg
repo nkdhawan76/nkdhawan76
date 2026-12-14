@@ -1,33 +1,33 @@
 <svg width="100%" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="60%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#161B2E"/>
+      <stop offset="0%" stop-color="#052E16"/>
+      <stop offset="55%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#065F46"/>
     </linearGradient>
 
     <radialGradient id="f-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="f-rule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.75"/>
-      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#065F46" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#10B981" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#065F46" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="f-shimmer" x1="-30%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#E0E7FF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ECFDF5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
       <animate attributeName="x1" values="-30%;110%" dur="4.5s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0%;140%" dur="4.5s" repeatCount="indefinite"/>
     </linearGradient>
 
     <pattern id="f-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.08"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#A7F3D0" stroke-width="0.5" stroke-opacity="0.1"/>
     </pattern>
   </defs>
 
@@ -37,29 +37,29 @@
   <circle cx="600" cy="85" r="320" fill="url(#f-glow)">
     <animate attributeName="r" values="290;350;290" dur="8s" repeatCount="indefinite"/>
   </circle>
-  <rect x="1" y="1" width="1198" height="168" rx="13" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="168" rx="13" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
 
   <!-- Top Animated Shimmer Rule -->
   <rect x="64" y="24" width="1072" height="1.5" fill="url(#f-rule)"/>
   <rect x="64" y="24" width="1072" height="1.5" fill="url(#f-shimmer)"/>
 
   <!-- Eyebrow Status -->
-  <circle cx="408" cy="57" r="4" fill="#10B981">
+  <circle cx="408" cy="57" r="4" fill="#34D399">
     <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.75;0" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="408" cy="57" r="4" fill="#10B981"/>
-  <text x="422" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="1.4">
+  <circle cx="408" cy="57" r="4" fill="#34D399"/>
+  <text x="422" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7" letter-spacing="1.4">
     AVAILABLE FOR ARCHITECTURE &amp; PRODUCT BUILDS
   </text>
 
   <!-- Headline -->
-  <text x="600" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">
+  <text x="600" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">
     Ready to Ship Production Software Without an Internal Team?
   </text>
 
   <!-- Subtext -->
-  <text x="600" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
+  <text x="600" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#D1FAE5" letter-spacing="0.2">
     Partner directly with DevSparks India  ·  Full-Stack Platforms, FinTech Gateways &amp; AI Systems
   </text>
 </svg>
