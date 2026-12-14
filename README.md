@@ -128,6 +128,16 @@
 ### Engineering Activity &amp; Telemetry
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Season Contribution Graph" />
 </div>
 
