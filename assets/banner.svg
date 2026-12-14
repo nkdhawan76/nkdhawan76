@@ -1,57 +1,58 @@
-<svg width="100%" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#1E1B4B"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#161B2E"/>
     </linearGradient>
-    <radialGradient id="spot-purple" cx="20%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    <radialGradient id="glow-left" cx="15%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="spot-cyan" cx="85%" cy="75%" r="55%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+    <radialGradient id="glow-right" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E0E7FF"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#6366F1" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#0EA5E9" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.08"/>
     </pattern>
   </defs>
 
-  <!-- Base Card -->
-  <rect width="1200" height="240" rx="18" fill="url(#bg-grad)"/>
-  <rect width="1200" height="240" rx="18" fill="url(#dot-grid)"/>
-  <rect width="1200" height="240" rx="18" fill="url(#spot-purple)"/>
-  <rect width="1200" height="240" rx="18" fill="url(#spot-cyan)"/>
-  <rect x="1" y="1" width="1198" height="238" rx="17" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Canvas -->
+  <rect width="1200" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#glow-left)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#glow-right)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="13" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
 
-  <!-- Top Status Pill -->
-  <rect x="435" y="34" width="330" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
-  <circle cx="456" cy="48" r="4.5" fill="#10B981"/>
-  <text x="469" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">
-    FOUNDER @DEVSPARKS INDIA · OPEN TO BUILD
+  <!-- Top Eyebrow Metadata -->
+  <text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#38BDF8" letter-spacing="1.8">
+    10+ YEARS ENGINEERING  ·  PRINCIPAL ARCHITECT  ·  FOUNDER @ DEVSPARKS INDIA
   </text>
 
-  <!-- Main Name -->
-  <text x="600" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">
+  <!-- Name -->
+  <text x="64" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">
     Nikhil Dhawan
   </text>
 
-  <!-- Crisp Role Subtitle -->
-  <text x="600" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94A3B8" letter-spacing="0.4">
-    Full-Stack Architect   ·   Zero-Fee FinTech Systems   ·   Production AI Pipelines
+  <!-- Architectural Positioning -->
+  <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
+    Distributed Web Platforms  ·  Sovereign FinTech &amp; UPI Infrastructure  ·  Production AI Systems
   </text>
 
-  <!-- Subtle Bottom Accent Divider -->
-  <rect x="260" y="196" width="680" height="2" rx="1" fill="url(#accent-line)"/>
+  <!-- Right-side subtle architectural badge -->
+  <rect x="944" y="42" width="192" height="30" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <circle cx="962" cy="57" r="4" fill="#10B981"/>
+  <text x="974" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.6">
+    JAIPUR, IN · IST
+  </text>
+
+  <!-- Bottom Accent Rule -->
+  <rect x="64" y="188" width="1072" height="1.5" fill="url(#rule)"/>
 </svg>
