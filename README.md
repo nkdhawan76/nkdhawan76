@@ -1,7 +1,9 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/banner.svg" width="100%" alt="Nikhil Dhawan — Principal Full-Stack Architect" />
 
-  <br/>
+  <a href="https://devsparksindia.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=%3E+Architecting+production+web+platforms+%26+zero-fee+UPI+gateways;%3E+Shipping+LLM+pipelines+%26+automated+systems+for+10%2B+years;%3E+Building+end-to-end+software+without+internal+team+overhead" alt="Architecture Focus" />
+  </a>
 
   <p>
     <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/DevSparks_India-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="DevSparks India" /></a>

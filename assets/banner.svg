@@ -5,20 +5,50 @@
       <stop offset="60%" stop-color="#0F172A"/>
       <stop offset="100%" stop-color="#161B2E"/>
     </linearGradient>
-    <radialGradient id="glow-left" cx="15%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+
+    <radialGradient id="glow-left" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-right" cx="85%" cy="80%" r="50%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.15"/>
+
+    <radialGradient id="glow-right" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
     </radialGradient>
+
     <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#6366F1" stop-opacity="0.7"/>
-      <stop offset="75%" stop-color="#0EA5E9" stop-opacity="0.7"/>
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
+
+    <!-- Animated Shimmer Sweep on Bottom Rule -->
+    <linearGradient id="shimmer" x1="-30%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E0E7FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+      <animate attributeName="x1" values="-30%;110%" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;140%" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Subtle Signal Packet Gradients -->
+    <linearGradient id="pulse-line-1" x1="-20%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <animate attributeName="x1" values="-20%;120%" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;140%" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="pulse-line-2" x1="120%" y1="0%" x2="140%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+      <animate attributeName="x1" values="120%;-20%" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="140%;0%" dur="6.8s" repeatCount="indefinite"/>
+    </linearGradient>
+
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.08"/>
     </pattern>
@@ -27,32 +57,59 @@
   <!-- Canvas -->
   <rect width="1200" height="230" rx="14" fill="url(#bg)"/>
   <rect width="1200" height="230" rx="14" fill="url(#grid)"/>
-  <rect width="1200" height="230" rx="14" fill="url(#glow-left)"/>
-  <rect width="1200" height="230" rx="14" fill="url(#glow-right)"/>
+
+  <!-- Drifting Ambient Glows -->
+  <circle cx="220" cy="70" r="240" fill="url(#glow-left)">
+    <animate attributeName="cx" values="200;280;200" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="60;95;60" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="175" r="230" fill="url(#glow-right)">
+    <animate attributeName="cx" values="990;910;990" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;140;180" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Horizontal Telemetry Signal Lines -->
+  <rect x="64" y="64" width="1072" height="1" fill="url(#pulse-line-1)" opacity="0.45"/>
+  <rect x="64" y="160" width="1072" height="1" fill="url(#pulse-line-2)" opacity="0.4"/>
+
+  <!-- Border -->
   <rect x="1" y="1" width="1198" height="228" rx="13" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
 
-  <!-- Top Eyebrow Metadata -->
-  <text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#38BDF8" letter-spacing="1.8">
+  <!-- Top Eyebrow Metadata (Fade In) -->
+  <text x="64" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#38BDF8" letter-spacing="1.8" opacity="0">
     10+ YEARS ENGINEERING  ·  PRINCIPAL ARCHITECT  ·  FOUNDER @ DEVSPARKS INDIA
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" fill="freeze"/>
   </text>
 
-  <!-- Name -->
-  <text x="64" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">
-    Nikhil Dhawan
-  </text>
+  <!-- Name (Smooth Slide + Fade In) -->
+  <g opacity="0">
+    <text x="64" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">
+      Nikhil Dhawan
+    </text>
+    <animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.15s" dur="0.8s" fill="freeze"/>
+  </g>
 
-  <!-- Architectural Positioning -->
-  <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
-    Distributed Web Platforms  ·  Sovereign FinTech &amp; UPI Infrastructure  ·  Production AI Systems
-  </text>
+  <!-- Architectural Positioning (Fade In) -->
+  <g opacity="0">
+    <text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
+      Distributed Web Platforms  ·  Sovereign FinTech &amp; UPI Infrastructure  ·  Production AI Systems
+    </text>
+    <animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.8s" fill="freeze"/>
+  </g>
 
-  <!-- Right-side subtle architectural badge -->
-  <rect x="944" y="42" width="192" height="30" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-  <circle cx="962" cy="57" r="4" fill="#10B981"/>
-  <text x="974" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.6">
+  <!-- Right-side Live Telemetry Badge with Pulsing Radar Dot -->
+  <rect x="944" y="38" width="192" height="30" rx="6" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+  <circle cx="962" cy="53" r="4" fill="#10B981">
+    <animate attributeName="r" values="4;11" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.75;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="962" cy="53" r="4" fill="#10B981"/>
+  <text x="974" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.6">
     JAIPUR, IN · IST
   </text>
 
-  <!-- Bottom Accent Rule -->
+  <!-- Bottom Accent Rule + Animated Shimmer -->
   <rect x="64" y="188" width="1072" height="1.5" fill="url(#rule)"/>
+  <rect x="64" y="188" width="1072" height="1.5" fill="url(#shimmer)"/>
 </svg>
