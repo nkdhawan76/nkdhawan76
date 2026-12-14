@@ -7,14 +7,25 @@
     </linearGradient>
 
     <radialGradient id="glow-left" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="glow-right" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
     </radialGradient>
+
+    <!-- Animated Shimmering Name Gradient -->
+    <linearGradient id="name-grad" x1="-50%" y1="0%" x2="150%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="35%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="65%" stop-color="#C7D2FE"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+      <animate attributeName="x1" values="-100%;100%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
 
     <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
@@ -26,31 +37,36 @@
     <!-- Animated Shimmer Sweep on Bottom Rule -->
     <linearGradient id="shimmer" x1="-30%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#E0E7FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#E0E7FF" stop-opacity="1"/>
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-      <animate attributeName="x1" values="-30%;110%" dur="4.2s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0%;140%" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="-30%;110%" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;140%" dur="3.6s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <!-- Subtle Signal Packet Gradients -->
+    <!-- Horizontal Signal Packet Gradients -->
     <linearGradient id="pulse-line-1" x1="-20%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-      <animate attributeName="x1" values="-20%;120%" dur="5.5s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0%;140%" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="-20%;120%" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;140%" dur="4.2s" repeatCount="indefinite"/>
     </linearGradient>
 
     <linearGradient id="pulse-line-2" x1="120%" y1="0%" x2="140%" y2="0%">
       <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-      <animate attributeName="x1" values="120%;-20%" dur="6.8s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="140%;0%" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="120%;-20%" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="140%;0%" dur="5.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
     </linearGradient>
 
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.08"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.5" stroke-opacity="0.09"/>
     </pattern>
   </defs>
 
@@ -60,56 +76,104 @@
 
   <!-- Drifting Ambient Glows -->
   <circle cx="220" cy="70" r="240" fill="url(#glow-left)">
-    <animate attributeName="cx" values="200;280;200" dur="10s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="60;95;60" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="190;300;190" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="55;105;55" dur="7s" repeatCount="indefinite"/>
   </circle>
   <circle cx="980" cy="175" r="230" fill="url(#glow-right)">
-    <animate attributeName="cx" values="990;910;990" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="180;140;180" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1010;890;1010" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;125;180" dur="7.5s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Subtle Horizontal Telemetry Signal Lines -->
-  <rect x="64" y="64" width="1072" height="1" fill="url(#pulse-line-1)" opacity="0.45"/>
-  <rect x="64" y="160" width="1072" height="1" fill="url(#pulse-line-2)" opacity="0.4"/>
+  <!-- Horizontal Telemetry Signal Lines -->
+  <rect x="64" y="64" width="1072" height="1" fill="url(#pulse-line-1)" opacity="0.65"/>
+  <rect x="64" y="162" width="1072" height="1" fill="url(#pulse-line-2)" opacity="0.6"/>
 
   <!-- Border -->
-  <rect x="1" y="1" width="1198" height="228" rx="13" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="228" rx="13" stroke="#334155" stroke-opacity="0.75" stroke-width="1"/>
 
-  <!-- Top Eyebrow Metadata (Fade In) -->
+  <!-- Top Eyebrow Metadata -->
   <text x="64" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#38BDF8" letter-spacing="1.8" opacity="0">
     10+ YEARS ENGINEERING  ·  PRINCIPAL ARCHITECT  ·  FOUNDER @ DEVSPARKS INDIA
-    <animate attributeName="opacity" from="0" to="1" dur="0.7s" fill="freeze"/>
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" fill="freeze"/>
   </text>
 
-  <!-- Name (Smooth Slide + Fade In) -->
+  <!-- Name with Animated Gradient Shimmer -->
   <g opacity="0">
-    <text x="64" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">
+    <text x="64" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="url(#name-grad)" letter-spacing="-0.8">
       Nikhil Dhawan
     </text>
-    <animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.8s" fill="freeze"/>
-    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.15s" dur="0.8s" fill="freeze"/>
+    <animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.1s" dur="0.7s" fill="freeze"/>
   </g>
 
-  <!-- Architectural Positioning (Fade In) -->
+  <!-- Architectural Positioning -->
   <g opacity="0">
     <text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8" letter-spacing="0.2">
       Distributed Web Platforms  ·  Sovereign FinTech &amp; UPI Infrastructure  ·  Production AI Systems
     </text>
-    <animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.8s" fill="freeze"/>
+    <animate attributeName="opacity" from="0" to="1" begin="0.25s" dur="0.7s" fill="freeze"/>
   </g>
 
   <!-- Right-side Live Telemetry Badge with Pulsing Radar Dot -->
-  <rect x="944" y="38" width="192" height="30" rx="6" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
-  <circle cx="962" cy="53" r="4" fill="#10B981">
-    <animate attributeName="r" values="4;11" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.75;0" dur="2s" repeatCount="indefinite"/>
+  <rect x="944" y="34" width="192" height="30" rx="6" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+  <circle cx="962" cy="49" r="4" fill="#10B981">
+    <animate attributeName="r" values="4;12" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="962" cy="53" r="4" fill="#10B981"/>
-  <text x="974" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.6">
+  <circle cx="962" cy="49" r="4" fill="#10B981"/>
+  <text x="974" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.6">
     JAIPUR, IN · IST
   </text>
 
+  <!-- Right-side Animated System Architecture & Throughput Widget -->
+  <g transform="translate(944, 86)">
+    <rect x="0" y="0" width="192" height="72" rx="8" fill="#090D16" fill-opacity="0.7" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- 3-Node Circuit with Travelling Data Packet -->
+    <line x1="24" y1="22" x2="86" y2="22" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="24" cy="22" r="4.5" fill="#6366F1"/>
+    <circle cx="55" cy="22" r="4.5" fill="#38BDF8"/>
+    <circle cx="86" cy="22" r="4.5" fill="#10B981"/>
+
+    <!-- Travelling Packet Dot -->
+    <circle cx="24" cy="22" r="2.5" fill="#F8FAFC">
+      <animate attributeName="cx" values="24;86;24" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Node Labels -->
+    <text x="16" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#64748B">API</text>
+    <text x="45" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#64748B">CORE</text>
+    <text x="80" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#64748B">AI</text>
+
+    <!-- Animated Throughput Bars -->
+    <rect x="122" y="28" width="6" height="24" rx="2" fill="url(#bar-grad)">
+      <animate attributeName="height" values="12;34;16;28;12" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="40;18;36;24;40" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="133" y="20" width="6" height="32" rx="2" fill="url(#bar-grad)">
+      <animate attributeName="height" values="28;14;36;20;28" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="24;38;16;32;24" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="144" y="16" width="6" height="36" rx="2" fill="url(#bar-grad)">
+      <animate attributeName="height" values="18;38;14;32;18" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="34;14;38;20;34" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="155" y="24" width="6" height="28" rx="2" fill="url(#bar-grad)">
+      <animate attributeName="height" values="34;16;26;38;34" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="18;36;26;14;18" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="166" y="22" width="6" height="30" rx="2" fill="url(#bar-grad)">
+      <animate attributeName="height" values="14;30;38;18;14" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="38;22;14;34;38" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Status Caption -->
+    <text x="14" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#38BDF8" letter-spacing="0.8">
+      SYS_STATUS: 99.98% UP
+    </text>
+  </g>
+
   <!-- Bottom Accent Rule + Animated Shimmer -->
-  <rect x="64" y="188" width="1072" height="1.5" fill="url(#rule)"/>
-  <rect x="64" y="188" width="1072" height="1.5" fill="url(#shimmer)"/>
+  <rect x="64" y="188" width="1072" height="2" fill="url(#rule)"/>
+  <rect x="64" y="188" width="1072" height="2" fill="url(#shimmer)"/>
 </svg>
