@@ -1,17 +1,12 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/banner.svg" width="100%" alt="Nikhil Dhawan Banner" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Founder+%40DevSparks+India;Full-Stack+Architect+%26+Software+Engineer;Zero-Fee+FinTech+%26+UPI+Gateway+Innovator;Production+AI+Automation+%26+LLM+Pipelines;Building+Modern+Software+Without+Internal+Teams" alt="Typing SVG" />
+  <a href="https://devsparksindia.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=680&lines=Launch+Production+Software+Without+an+Internal+Team+%E2%9A%A1;Zero-Fee+UPI+Payment+Gateways+%26+FinTech+Systems+%F0%9F%92%B3;Production+AI+Automation+%26+Full-Stack+Web+Apps+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 
   <p>
-    <b>Transforming visionary concepts into high-performance, production-ready software systems ⚡</b>
-  </p>
-
-  <p>
-    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Company-DevSparks_India-6D28D9?style=for-the-badge&logo=rocket&logoColor=white" alt="DevSparks India" /></a>
-    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/Portfolio-devsparksindia.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://devsparksindia.com/"><img src="https://img.shields.io/badge/DevSparks_India-Website-6D28D9?style=for-the-badge&logo=rocket&logoColor=white" alt="DevSparks India" /></a>
     <a href="https://www.linkedin.com/in/nkdhawan76/"><img src="https://img.shields.io/badge/LinkedIn-nkdhawan76-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/nkdhawan76"><img src="https://img.shields.io/badge/GitHub-nkdhawan76-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Contributions-3%2C044%2B_in_the_last_year-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="3,044 contributions in the last year" />
@@ -19,9 +14,22 @@
   </p>
 </div>
 
-<br/>
-
-> **Core Mission:** Empowering founders, growing startups, and SMBs to launch production-grade digital products without the overhead of hiring an internal development team.
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <b>🚀 Zero-Team Delivery</b><br/>
+      <sub>End-to-end product builds for founders &amp; SMBs without hiring overhead.</sub>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <b>💳 Sovereign FinTech</b><br/>
+      <sub>Zero-fee UPI gateways, dynamic QR rotation &amp; real-time bank webhooks.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <b>🤖 Production AI &amp; Ops</b><br/>
+      <sub>LLM automation pipelines, diagnostics tooling &amp; uptime monitoring.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
