@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/banner.svg" width="100%" alt="Nikhil Dhawan Banner" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Founder+%40DevSparks+India;Full-Stack+Architect+%26+Software+Engineer;Zero-Fee+FinTech+%26+UPI+Gateway+Innovator;Production+AI+Automation+%26+LLM+Pipelines;Building+Modern+Software+Without+Internal+Teams" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Founder+%40DevSparks+India;Full-Stack+Architect+%26+Software+Engineer;Zero-Fee+FinTech+%26+UPI+Gateway+Innovator;Production+AI+Automation+%26+LLM+Pipelines;Building+Modern+Software+Without+Internal+Teams" alt="Typing SVG" />
   </a>
 
   <p>
@@ -25,24 +25,35 @@
 
 ---
 
-### 👨‍💻 Executive Summary & DevSparks India
+### 👨‍💻 Executive Summary
 
 <table>
   <tr>
     <td width="52%" valign="top">
-      <h4>👋 Profile & Leadership</h4>
+
+```ts
+const nikhil = {
+  role: "Founder & Lead Architect",
+  company: "DevSparks India",
+  location: "Jaipur, Rajasthan, India 🇮🇳",
+  focus: [
+    "Full-Stack Web Apps",
+    "Zero-Fee FinTech & UPI Gateways",
+    "Production AI & LLM Pipelines",
+    "System Diagnostics & DevOps",
+  ],
+  availableFor: "Product Builds & Tech Advisory",
+};
+```
+
+  </td>
+  <td width="48%" valign="top">
+      <h4>🎯 Why Founders Work With Us</h4>
       <ul>
-        <li>📍 <b>Based In:</b> Jaipur, Rajasthan, India 🇮🇳</li>
-        <li>🚀 <b>Founder & Lead Architect:</b> <a href="https://devsparksindia.com/"><b>@DevSparks India</b></a> — engineering end-to-end web apps, resilient backends, FinTech payment systems, and AI automation.</li>
-      </ul>
-    </td>
-    <td width="48%" valign="top">
-      <h4>🎯 Core Specialties</h4>
-      <ul>
-        <li>⚛️ <b>Full-Stack Web:</b> Next.js, React & TypeScript architectures</li>
-        <li>💳 <b>FinTech Systems:</b> Self-hosted zero-fee UPI gateways</li>
-        <li>🤖 <b>AI & Automation:</b> LLM pipelines & prompt engineering</li>
-        <li>🛠️ <b>Diagnostics:</b> Windows automation & CI/CD workflows</li>
+        <li>⚡ <b>Zero Team Overhead:</b> End-to-end delivery from architecture to production deployment.</li>
+        <li>💳 <b>FinTech Grade:</b> Self-hosted zero-fee UPI gateways, dynamic QR & webhook verification.</li>
+        <li>🤖 <b>AI-Native:</b> Practical LLM workflows, prompt systems & business automation.</li>
+        <li>🛡️ <b>Reliable Ops:</b> Self-hosted uptime monitoring, diagnostics & CI/CD pipelines.</li>
       </ul>
     </td>
   </tr>
@@ -81,6 +92,19 @@
   </tr>
 </table>
 
+<details>
+  <summary><b>🧭 How We Ship Production Software (4-Step Delivery Workflow)</b></summary>
+  <br/>
+
+| Phase | Focus | Outcome |
+| :--- | :--- | :--- |
+| **01 · Discovery** | Product scope, user flows & ROI alignment | Clear technical roadmap |
+| **02 · Architecture** | Database schema, API contracts & UI system | Scalable foundation |
+| **03 · Build & AI** | Full-stack implementation & automated testing | Production-ready codebase |
+| **04 · Ship & Monitor** | Docker/cloud deploy, CI/CD & uptime alerts | Zero-downtime operations |
+
+</details>
+
 ---
 
 ### 🛠️ Tech Stack & Arsenal
@@ -107,28 +131,31 @@
     <td width="50%" valign="top">
       <h3>💳 <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code">Your-Paymant-Gaeway-QR-Code</a></h3>
       <p>Self-hosted, sovereign zero-fee UPI payment gateway with dynamic single-use QR rotation, dual bank SMS/Gmail verification & merchant operations hub.</p>
-      <p><code>FinTech</code> • <code>UPI Integration</code> • <code>Node.js</code> • <code>Zero-Fee</code></p>
+      <p><code>FinTech</code> • <code>UPI</code> • <code>Node.js</code> • <code>Zero-Fee</code></p>
       <a href="https://github.com/nkdhawan76/Your-Paymant-Gaeway-QR-Code">
         <img src="https://img.shields.io/badge/Explore_Payment_Gateway-%E2%86%92-6D28D9?style=flat-square" alt="Explore Payment Gateway" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/Your-Paymant-Gaeway-QR-Code?style=flat-square&color=0EA5E9" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/nkdhawan76/WindowsFixKit">WindowsFixKit</a></h3>
       <p>Comprehensive Windows diagnostics, repair, networking & system troubleshooting toolkit designed for automated system maintenance.</p>
-      <p><code>PowerShell</code> • <code>Windows Diagnostics</code> • <code>SysAdmin</code></p>
+      <p><code>PowerShell</code> • <code>Diagnostics</code> • <code>SysAdmin</code></p>
       <a href="https://github.com/nkdhawan76/WindowsFixKit">
         <img src="https://img.shields.io/badge/Explore_WindowsFixKit-%E2%86%92-0EA5E9?style=flat-square" alt="Explore WindowsFixKit" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/WindowsFixKit?style=flat-square&color=6D28D9" alt="Stars" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>💼 <a href="https://github.com/nkdhawan76/devb.io">devb.io</a></h3>
       <p>AI-powered portfolio generator that transforms live GitHub activity into a dynamic, modern developer portfolio without manual maintenance.</p>
-      <p><code>AI Portfolio</code> • <code>TypeScript</code> • <code>Developer Tools</code></p>
+      <p><code>AI Portfolio</code> • <code>TypeScript</code> • <code>DevTools</code></p>
       <a href="https://github.com/nkdhawan76/devb.io">
         <img src="https://img.shields.io/badge/Explore_devb.io-%E2%86%92-0EA5E9?style=flat-square" alt="Explore devb.io" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/devb.io?style=flat-square&color=6D28D9" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/nkdhawan76/system-prompts-ai-tools">system-prompts-ai-tools</a></h3>
@@ -137,6 +164,7 @@
       <a href="https://github.com/nkdhawan76/system-prompts-ai-tools">
         <img src="https://img.shields.io/badge/Explore_AI_Tools-%E2%86%92-6D28D9?style=flat-square" alt="Explore AI Tools" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/system-prompts-ai-tools?style=flat-square&color=0EA5E9" alt="Stars" />
     </td>
   </tr>
   <tr>
@@ -147,14 +175,16 @@
       <a href="https://github.com/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design">
         <img src="https://img.shields.io/badge/Explore_3D_Design-%E2%86%92-6D28D9?style=flat-square" alt="Explore 3D Design" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/PRMP-E-Commerce-landing-Page-3D-Design?style=flat-square&color=0EA5E9" alt="Stars" />
     </td>
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/nkdhawan76/uptime-kuma">uptime-kuma</a></h3>
       <p>Self-hosted monitoring solution ensuring high availability, latency tracking, and status dashboards across client services and infrastructure.</p>
-      <p><code>DevOps</code> • <code>Service Monitoring</code> • <code>Infrastructure</code></p>
+      <p><code>DevOps</code> • <code>Monitoring</code> • <code>Infrastructure</code></p>
       <a href="https://github.com/nkdhawan76/uptime-kuma">
         <img src="https://img.shields.io/badge/Explore_Uptime_Kuma-%E2%86%92-0EA5E9?style=flat-square" alt="Explore Uptime Kuma" />
       </a>
+      <img src="https://img.shields.io/github/stars/nkdhawan76/uptime-kuma?style=flat-square&color=6D28D9" alt="Stars" />
     </td>
   </tr>
 </table>
@@ -166,6 +196,14 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/github-skyline-3d.svg" width="100%" alt="3D Contribution Skyline" />
 </div>
+
+<details>
+  <summary><b>🗓️ View Animated 3D Season Contribution Graph</b></summary>
+  <br/>
+  <div align="center">
+    <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Season Contribution Graph" />
+  </div>
+</details>
 
 <br/>
 
