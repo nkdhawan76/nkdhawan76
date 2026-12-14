@@ -128,16 +128,8 @@
 ### Engineering Activity &amp; Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/github-skyline-3d.svg" width="100%" alt="3D Contribution Skyline" />
+  <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Season Contribution Graph" />
 </div>
-
-<details open>
-  <summary><b>Animated 3D Isometric Contribution Graph</b></summary>
-  <br/>
-  <div align="center">
-    <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/profile-3d-contrib/profile-season-animate.svg" width="100%" alt="3D Season Contribution Graph" />
-  </div>
-</details>
 
 <br/>
 
