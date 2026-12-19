@@ -162,8 +162,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://open.spotify.com/playlist/3iafyvBLWqpjbPGxIVU08Q">
-    <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/playlist.svg" width="100%" alt="Listen to Nikhil's Coding Playlist on Spotify" />
+  <a href="https://open.spotify.com/track/1de6YDcMK93DRCIv71DPYA?si=d0187bb1fc2c44ae">
+    <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/playlist.svg" width="100%" alt="Listen to Nikhil's Coding Track on Spotify" />
   </a>
 </div>
 
