@@ -159,6 +159,14 @@
   </tr>
 </table>
 
+<br/>
+
+<div align="center">
+  <a href="https://open.spotify.com/playlist/3iafyvBLWqpjbPGxIVU08Q">
+    <img src="https://raw.githubusercontent.com/nkdhawan76/nkdhawan76/main/assets/playlist.svg" width="100%" alt="Listen to Nikhil's Coding Playlist on Spotify" />
+  </a>
+</div>
+
 ---
 
 <div align="center">
