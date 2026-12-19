@@ -8,11 +8,8 @@ const files = [
 
 const EXTRA_CSS = `
 .c{transform-box:fill-box;transform-origin:center}
-.u{rx:4px;ry:4px;fill:#14532d !important;filter:drop-shadow(0 0 3px rgba(20,83,45,0.45))}
-.u0{fill:#14532d !important}
-.u1,.u2{fill:#166534 !important}
-.u3,.u4,.u5,.u6,.u7{fill:#15803d !important}
-.s{filter:drop-shadow(0 0 4px rgba(139,92,246,0.7))}
+.u{rx:4px;ry:4px}
+.s{filter:drop-shadow(0 0 4px rgba(16,185,129,0.75))}
 .s0{transform-box:fill-box;transform-origin:center}
 `;
 
@@ -23,7 +20,6 @@ for (const filePath of files) {
   let svg = fs.readFileSync(fullPath, 'utf8');
 
   // Enhance each cell keyframe with a crisp hitting pop + impact flash right when eaten
-  // Original pattern: @keyframes c0{56.51%{fill:var(--c1)}56.53%,100%{fill:var(--ce)}}
   svg = svg.replace(
     /@keyframes (c[a-z0-9]+)\{(\d+(?:\.\d+)?)%\{fill:(var\(--c[1-4]\))\}(\d+(?:\.\d+)?)%,100%\{fill:var\(--ce\)\}\}/g,
     (_, name, p1, fillVar, p2) => {
@@ -37,7 +33,7 @@ for (const filePath of files) {
   // Inject enhanced CSS rules right before </style>
   svg = svg.replace('</style>', `${EXTRA_CSS}</style>`);
 
-  // Round corners on bottom progress bar rects
+  // Round corners on bottom progress bar rects while preserving progressive green colors
   svg = svg.replace(/<rect class="u /g, '<rect rx="4" ry="4" class="u ');
 
   fs.writeFileSync(fullPath, svg, 'utf8');
