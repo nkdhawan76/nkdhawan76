@@ -24,6 +24,7 @@ jobs:
       - name: Build custom 3D Contribution Skyline & Data
         run: |
           npm run build
+          node scripts/enhance-3d-spiderman.mjs
       - name: Commit & Push
         run: |
           git config user.name "github-actions[bot]"
