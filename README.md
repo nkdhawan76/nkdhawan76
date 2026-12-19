@@ -154,7 +154,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide_border=true&bg_color=00000000&title_color=059669&text_color=64748B" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nkdhawan76&layout=compact&hide=jupyter%20notebook&langs_count=6&hide_border=true&bg_color=00000000&title_color=059669&text_color=64748B" alt="Top Languages" />
     </td>
   </tr>
 </table>
