@@ -1,13 +1,13 @@
-<svg width="100%" height="auto" viewBox="0 0 1205 486" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="auto" viewBox="0 0 1185 486" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .building { transition: transform 0.2s ease; cursor: pointer; }
     .building:hover { opacity: 0.85; }
   </style>
-  <rect width="1205" height="486" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <rect width="1185" height="486" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
   
   <!-- Header Title -->
   <text x="30" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#24292F">
-    4,188 contributions in the last year
+    4,203 contributions in the last year
   </text>
   <text x="30" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#57609A">
     🏙️ 3D Contribution Skyline — Small buildings = few commits, Skyscrapers = high commit volume
@@ -34,420 +34,413 @@
     </text>
   
 
-      <g class="building" data-date="2025-12-14" data-count="0">
+      <g class="building" data-date="2025-12-21" data-count="0">
         <polygon points="71,247 87,247 87,250 71,250" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="87,247 93,235 93,238 87,250" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="71,247 87,247 93,235 77,235" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2025-12-15" data-count="0">
+      <g class="building" data-date="2025-12-22" data-count="0">
         <polygon points="70,273 86,273 86,276 70,276" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="86,273 92,261 92,264 86,276" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="70,273 86,273 92,261 76,261" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2025-12-16" data-count="0">
+      <g class="building" data-date="2025-12-23" data-count="0">
         <polygon points="69,299 85,299 85,302 69,302" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="85,299 91,287 91,290 85,302" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="69,299 85,299 91,287 75,287" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2025-12-17" data-count="0">
+      <g class="building" data-date="2025-12-24" data-count="0">
         <polygon points="68,325 84,325 84,328 68,328" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="84,325 90,313 90,316 84,328" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="68,325 84,325 90,313 74,313" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2025-12-18" data-count="0">
+      <g class="building" data-date="2025-12-25" data-count="0">
         <polygon points="67,351 83,351 83,354 67,354" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="83,351 89,339 89,342 83,354" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="67,351 83,351 89,339 73,339" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2025-12-19" data-count="0">
-        <polygon points="66,377 82,377 82,380 66,380" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="82,377 88,365 88,368 82,380" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="66,377 82,377 88,365 72,365" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
-      <g class="building" data-date="2025-12-20" data-count="0">
-        <polygon points="65,403 81,403 81,406 65,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="81,403 87,391 87,394 81,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="65,403 81,403 87,391 71,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      <g class="building" data-date="2025-12-26" data-count="1">
+        <polygon points="66,371 82,371 82,380 66,380" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="82,371 88,359 88,368 82,380" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="66,371 82,371 88,359 72,359" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2025-12-27" data-count="3">
-        <polygon points="85,390 101,390 101,406 85,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="101,390 107,378 107,394 101,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="85,390 101,390 107,378 91,378" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="65,390 81,390 81,406 65,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="81,390 87,378 87,394 81,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="65,390 81,390 87,378 71,378" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-01-03" data-count="1">
-        <polygon points="105,397 121,397 121,406 105,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="121,397 127,385 127,394 121,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="105,397 121,397 127,385 111,385" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="85,397 101,397 101,406 85,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="101,397 107,385 107,394 101,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="85,397 101,397 107,385 91,385" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-01-10" data-count="2">
-        <polygon points="125,393 141,393 141,406 125,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="141,393 147,381 147,394 141,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="125,393 141,393 147,381 131,381" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="105,393 121,393 121,406 105,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="121,393 127,381 127,394 121,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="105,393 121,393 127,381 111,381" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-01-17" data-count="0">
+        <polygon points="125,403 141,403 141,406 125,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="141,403 147,391 147,394 141,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="125,403 141,403 147,391 131,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-01-24" data-count="0">
         <polygon points="145,403 161,403 161,406 145,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="161,403 167,391 167,394 161,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="145,403 161,403 167,391 151,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-01-24" data-count="0">
+      <g class="building" data-date="2026-01-31" data-count="0">
         <polygon points="165,403 181,403 181,406 165,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="181,403 187,391 187,394 181,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="165,403 181,403 187,391 171,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-01-31" data-count="0">
+      <g class="building" data-date="2026-02-07" data-count="0">
         <polygon points="185,403 201,403 201,406 185,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="201,403 207,391 207,394 201,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="185,403 201,403 207,391 191,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-02-07" data-count="0">
+      <g class="building" data-date="2026-02-14" data-count="0">
         <polygon points="205,403 221,403 221,406 205,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="221,403 227,391 227,394 221,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="205,403 221,403 227,391 211,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-02-14" data-count="0">
+      <g class="building" data-date="2026-02-21" data-count="0">
         <polygon points="225,403 241,403 241,406 225,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="241,403 247,391 247,394 241,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="225,403 241,403 247,391 231,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-02-21" data-count="0">
+      <g class="building" data-date="2026-02-28" data-count="0">
         <polygon points="245,403 261,403 261,406 245,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="261,403 267,391 267,394 261,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="245,403 261,403 267,391 251,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-02-28" data-count="0">
+      <g class="building" data-date="2026-03-07" data-count="0">
         <polygon points="265,403 281,403 281,406 265,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="281,403 287,391 287,394 281,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="265,403 281,403 287,391 271,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-03-07" data-count="0">
+      <g class="building" data-date="2026-03-14" data-count="0">
         <polygon points="285,403 301,403 301,406 285,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="301,403 307,391 307,394 301,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="285,403 301,403 307,391 291,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-03-14" data-count="0">
+      <g class="building" data-date="2026-03-21" data-count="0">
         <polygon points="305,403 321,403 321,406 305,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="321,403 327,391 327,394 321,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="305,403 321,403 327,391 311,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-03-21" data-count="0">
-        <polygon points="325,403 341,403 341,406 325,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="341,403 347,391 347,394 341,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="325,403 341,403 347,391 331,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-03-28" data-count="5">
-        <polygon points="345,385 361,385 361,406 345,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="361,385 367,373 367,394 361,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="345,385 361,385 367,373 351,373" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="325,385 341,385 341,406 325,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="341,385 347,373 347,394 341,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="325,385 341,385 347,373 331,373" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-04-04" data-count="0">
+        <polygon points="345,403 361,403 361,406 345,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="361,403 367,391 367,394 361,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="345,403 361,403 367,391 351,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-04-11" data-count="0">
         <polygon points="365,403 381,403 381,406 365,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="381,403 387,391 387,394 381,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="365,403 381,403 387,391 371,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-04-11" data-count="0">
-        <polygon points="385,403 401,403 401,406 385,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="401,403 407,391 407,394 401,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="385,403 401,403 407,391 391,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-04-18" data-count="2">
-        <polygon points="405,393 421,393 421,406 405,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="421,393 427,381 427,394 421,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="405,393 421,393 427,381 411,381" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="385,393 401,393 401,406 385,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="401,393 407,381 407,394 401,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="385,393 401,393 407,381 391,381" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-04-25" data-count="0">
+        <polygon points="405,403 421,403 421,406 405,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="421,403 427,391 427,394 421,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="405,403 421,403 427,391 411,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-05-02" data-count="0">
         <polygon points="425,403 441,403 441,406 425,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="441,403 447,391 447,394 441,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="425,403 441,403 447,391 431,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-05-02" data-count="0">
+      <g class="building" data-date="2026-05-09" data-count="0">
         <polygon points="445,403 461,403 461,406 445,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="461,403 467,391 467,394 461,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="445,403 461,403 467,391 451,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-05-09" data-count="0">
+      <g class="building" data-date="2026-05-16" data-count="0">
         <polygon points="465,403 481,403 481,406 465,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="481,403 487,391 487,394 481,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="465,403 481,403 487,391 471,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-05-16" data-count="0">
+      <g class="building" data-date="2026-05-23" data-count="0">
         <polygon points="485,403 501,403 501,406 485,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="501,403 507,391 507,394 501,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="485,403 501,403 507,391 491,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-05-23" data-count="0">
+      <g class="building" data-date="2026-05-30" data-count="0">
         <polygon points="505,403 521,403 521,406 505,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="521,403 527,391 527,394 521,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="505,403 521,403 527,391 511,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-05-30" data-count="0">
-        <polygon points="525,403 541,403 541,406 525,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="541,403 547,391 547,394 541,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="525,403 541,403 547,391 531,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-06-06" data-count="4">
-        <polygon points="545,388 561,388 561,406 545,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="561,388 567,376 567,394 561,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="545,388 561,388 567,376 551,376" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="525,388 541,388 541,406 525,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="541,388 547,376 547,394 541,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="525,388 541,388 547,376 531,376" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-06-13" data-count="8">
-        <polygon points="565,380 581,380 581,406 565,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="581,380 587,368 587,394 581,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="565,380 581,380 587,368 571,368" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="545,380 561,380 561,406 545,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="561,380 567,368 567,394 561,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="545,380 561,380 567,368 551,368" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-06-20" data-count="1">
-        <polygon points="585,397 601,397 601,406 585,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="601,397 607,385 607,394 601,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="585,397 601,397 607,385 591,385" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="565,397 581,397 581,406 565,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="581,397 587,385 587,394 581,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="565,397 581,397 587,385 571,385" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-06-27" data-count="0">
+        <polygon points="585,403 601,403 601,406 585,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="601,403 607,391 607,394 601,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="585,403 601,403 607,391 591,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-07-04" data-count="0">
         <polygon points="605,403 621,403 621,406 605,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="621,403 627,391 627,394 621,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="605,403 621,403 627,391 611,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-07-04" data-count="0">
-        <polygon points="625,403 641,403 641,406 625,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="641,403 647,391 647,394 641,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="625,403 641,403 647,391 631,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-07-11" data-count="42">
-        <polygon points="645,346 661,346 661,406 645,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="661,346 667,334 667,394 661,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="645,346 661,346 667,334 651,334" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="625,346 641,346 641,406 625,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="641,346 647,334 647,394 641,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="625,346 641,346 647,334 631,334" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-07-18" data-count="141">
-        <polygon points="665,297 681,297 681,406 665,406" fill="#26873F" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="681,297 687,285 687,394 681,406" fill="#1D6B31" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="665,297 681,297 687,285 671,285" fill="#30A14E" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="645,297 661,297 661,406 645,406" fill="#26873F" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="661,297 667,285 667,394 661,406" fill="#1D6B31" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="645,297 661,297 667,285 651,285" fill="#30A14E" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-07-25" data-count="0">
+        <polygon points="665,403 681,403 681,406 665,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="681,403 687,391 687,394 681,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="665,403 681,403 687,391 671,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-08-01" data-count="0">
         <polygon points="685,403 701,403 701,406 685,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="701,403 707,391 707,394 701,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="685,403 701,403 707,391 691,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-08-01" data-count="0">
+      <g class="building" data-date="2026-08-08" data-count="0">
         <polygon points="705,403 721,403 721,406 705,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="721,403 727,391 727,394 721,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="705,403 721,403 727,391 711,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-08-08" data-count="0">
+      <g class="building" data-date="2026-08-15" data-count="0">
         <polygon points="725,403 741,403 741,406 725,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="741,403 747,391 747,394 741,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="725,403 741,403 747,391 731,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-08-15" data-count="0">
-        <polygon points="745,403 761,403 761,406 745,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="761,403 767,391 767,394 761,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="745,403 761,403 767,391 751,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-08-22" data-count="19">
-        <polygon points="765,366 781,366 781,406 765,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="781,366 787,354 787,394 781,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="765,366 781,366 787,354 771,354" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="745,366 761,366 761,406 745,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="761,366 767,354 767,394 761,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="745,366 761,366 767,354 751,354" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-08-29" data-count="0">
-        <polygon points="785,403 801,403 801,406 785,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="801,403 807,391 807,394 801,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="785,403 801,403 807,391 791,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="765,403 781,403 781,406 765,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="781,403 787,391 787,394 781,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="765,403 781,403 787,391 771,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-09-05" data-count="26">
-        <polygon points="805,359 821,359 821,406 805,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="821,359 827,347 827,394 821,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="805,359 821,359 827,347 811,347" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="785,359 801,359 801,406 785,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="801,359 807,347 807,394 801,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="785,359 801,359 807,347 791,347" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-09-12" data-count="0">
-        <polygon points="825,403 841,403 841,406 825,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="841,403 847,391 847,394 841,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="825,403 841,403 847,391 831,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="805,403 821,403 821,406 805,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="821,403 827,391 827,394 821,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="805,403 821,403 827,391 811,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-09-19" data-count="17">
-        <polygon points="845,368 861,368 861,406 845,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="861,368 867,356 867,394 861,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="845,368 861,368 867,356 851,356" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="825,368 841,368 841,406 825,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="841,368 847,356 847,394 841,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="825,368 841,368 847,356 831,356" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-09-26" data-count="21">
-        <polygon points="865,364 881,364 881,406 865,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="881,364 887,352 887,394 881,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="865,364 881,364 887,352 871,352" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="845,364 861,364 861,406 845,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="861,364 867,352 867,394 861,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="845,364 861,364 867,352 851,352" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-10-03" data-count="55">
-        <polygon points="885,338 901,338 901,406 885,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="901,338 907,326 907,394 901,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="885,338 901,338 907,326 891,326" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="865,338 881,338 881,406 865,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="881,338 887,326 887,394 881,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="865,338 881,338 887,326 871,326" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-10-10" data-count="80">
-        <polygon points="905,324 921,324 921,406 905,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="921,324 927,312 927,394 921,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="905,324 921,324 927,312 911,312" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="885,324 901,324 901,406 885,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="901,324 907,312 907,394 901,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="885,324 901,324 907,312 891,312" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-10-17" data-count="23">
-        <polygon points="925,362 941,362 941,406 925,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="941,362 947,350 947,394 941,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="925,362 941,362 947,350 931,350" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="905,362 921,362 921,406 905,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="921,362 927,350 927,394 921,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="905,362 921,362 927,350 911,350" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-10-24" data-count="57">
-        <polygon points="945,337 961,337 961,406 945,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="961,337 967,325 967,394 961,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="945,337 961,337 967,325 951,325" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="925,337 941,337 941,406 925,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="941,337 947,325 947,394 941,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="925,337 941,337 947,325 931,325" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-10-31" data-count="108">
-        <polygon points="965,310 981,310 981,406 965,406" fill="#26873F" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="981,310 987,298 987,394 981,406" fill="#1D6B31" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="965,310 981,310 987,298 971,298" fill="#30A14E" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="945,310 961,310 961,406 945,406" fill="#26873F" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="961,310 967,298 967,394 961,406" fill="#1D6B31" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="945,310 961,310 967,298 951,298" fill="#30A14E" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-11-07" data-count="9">
+        <polygon points="965,378 981,378 981,406 965,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="981,378 987,366 987,394 981,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="965,378 981,378 987,366 971,366" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-11-14" data-count="9">
         <polygon points="985,378 1001,378 1001,406 985,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="1001,378 1007,366 1007,394 1001,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="985,378 1001,378 1007,366 991,366" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-11-14" data-count="9">
-        <polygon points="1005,378 1021,378 1021,406 1005,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="1021,378 1027,366 1027,394 1021,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="1005,378 1021,378 1027,366 1011,366" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-11-21" data-count="28">
-        <polygon points="1025,357 1041,357 1041,406 1025,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="1041,357 1047,345 1047,394 1041,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="1025,357 1041,357 1047,345 1031,345" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="1005,357 1021,357 1021,406 1005,406" fill="#7AD188" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="1021,357 1027,345 1027,394 1021,406" fill="#5CB96B" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="1005,357 1021,357 1027,345 1011,345" fill="#9BE9A8" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
       <g class="building" data-date="2026-11-28" data-count="0">
+        <polygon points="1025,403 1041,403 1041,406 1025,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="1041,403 1047,391 1047,394 1041,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="1025,403 1041,403 1047,391 1031,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+      </g>
+    
+
+      <g class="building" data-date="2026-12-05" data-count="0">
         <polygon points="1045,403 1061,403 1061,406 1045,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="1061,403 1067,391 1067,394 1061,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="1045,403 1061,403 1067,391 1051,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-12-05" data-count="0">
+      <g class="building" data-date="2026-12-12" data-count="0">
         <polygon points="1065,403 1081,403 1081,406 1065,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
         <polygon points="1081,403 1087,391 1087,394 1081,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
         <polygon points="1065,403 1081,403 1087,391 1071,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-      <g class="building" data-date="2026-12-12" data-count="0">
-        <polygon points="1085,403 1101,403 1101,406 1085,406" fill="#D5D9E0" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="1101,403 1107,391 1107,394 1101,406" fill="#BFC5D1" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="1085,403 1101,403 1107,391 1091,391" fill="#EBEDF0" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
-      </g>
-    
-
       <g class="building" data-date="2026-12-19" data-count="50">
-        <polygon points="1105,341 1121,341 1121,406 1105,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
-        <polygon points="1121,341 1127,329 1127,394 1121,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
-        <polygon points="1105,341 1121,341 1127,329 1111,329" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
+        <polygon points="1085,341 1101,341 1101,406 1085,406" fill="#34A853" stroke="#000000" stroke-opacity="0.08" stroke-width="0.5"/>
+        <polygon points="1101,341 1107,329 1107,394 1101,406" fill="#288842" stroke="#000000" stroke-opacity="0.1" stroke-width="0.5"/>
+        <polygon points="1085,341 1101,341 1107,329 1091,329" fill="#40C463" stroke="#000000" stroke-opacity="0.06" stroke-width="0.5"/>
       </g>
     
 
-  <g class="legend" transform="translate(1005, 462)">
+  <g class="legend" transform="translate(985, 462)">
     <text x="-32" y="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#57606A">Less</text>
     <rect x="0" y="0" width="11" height="11" rx="2" fill="#EBEDF0" stroke="#D0D7DE" stroke-width="0.5"/>
     <rect x="15" y="0" width="11" height="11" rx="2" fill="#9BE9A8"/>
